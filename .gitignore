@@ -1,0 +1,40 @@
+# Virtual environment
+.venv/
+venv/
+env/
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Editors
+.vscode/
+.idea/
+
+# Runtime-generated data
+data/extracted/
+data/normalized/
+data/chunks/
+data/page_images/
+data/qdrant/
+data/cache/
+data/temp/
+
+# Keep source documents private by default
+data/documents/*.pdf
+
+# Logs
+*.log
+
+# Operating systems
+Thumbs.db
+.DS_Store
+
+# React
+frontend/node_modules/
+frontend/dist/

@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+python-dotenv
+python-multipart
+groq
+pymupdf
+qdrant-client
+httpx
+tenacity
+orjson
+pytest
